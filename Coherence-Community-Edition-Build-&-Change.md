@@ -5,9 +5,9 @@ Normally to build everyhing, after having checked-out the branch/tag you're inte
 1. Enter the folder '/prj'
 2. Run a first `mvn install`
 
-Apart from the "usual" maven/pom targets/phases, this internally also uses ant to trigger the TDE tool to generate Java code out of the CBD files (the CBD files are the "real" source in that case). What is a bit confusing: in /prj/tde you have the ant scripts which trigger the TDE build. The real 'source' of that this triggers against is located, the CBD files, is located /tde though, so directly in the repository root, not in /prj/tde (additionally the different ant scripts in /prj/tde include a 'master-ant' script (build-import.xml) under /prj/ which in turn uses the TDE build tool located in the repository root /tools/...).
+Apart from the "usual" maven/pom targets/phases, this internally also uses ant to trigger the TDE tool to generate Java code out of the CBD files (the CBD files are the "real" source in that case). What is a bit confusing: in /prj/tde you have the ant scripts which trigger the TDE build. The real 'source' of that triggers against, the CBD files, is located under /tde though, so directly in the repository root, not in /prj/tde (additionally the different ant scripts in /prj/tde include a 'master-ant' script (build-import.xml) under /prj/ which in turn uses the TDE build tool located in the repository root /tools/...).
 
-So if you now, for example, want to change something in the above mentioned PartitionedCache class you would proceed like this:
+So if, for example, you want to change something in the above mentioned PartitionedCache class you would proceed like this:
 
 1. Start the TDE tool, for example like this: `/tools/tde/bin/tde` (or tde.cmd if using Windows), assure you have Java 8 on the path --> A Java Swing UI should show up.
 2. In the Project Menu choose "Open": ![](https://github.com/leolegenie/notes/blob/master/resources/tde/tde1.png) 
