@@ -10,11 +10,11 @@ Apart from the "usual" maven/pom targets/phases, this internally also uses ant t
 So if you now, for example, want to change something in the above mentioned PartitionedCache class you would proceed like this:
 
 1. Start the TDE tool, for example like this: `/tools/tde/bin/tde` (or tde.cmd if using Windows), assure you have Java 8 on the path --> A Java Swing UI should show up.
-2. In the Project Menu choose "Open" and select core-net/3.0, then click ok. If for whatever reason you don't see anything in that dialogue, click on Project Home and make sure this points to /tde (repository root/tde, NOT repository root/prj/tde). --> On the left side you should now have nodes in the Classes and Components tabs.
-3. Select the Components tab and navigate to the component you are interested here, in this example: Util/Daemon/QueueProcessor/Service/Grid/PartitionedService/PartitionedCache. Double click on that node. --> On the right hand side some windows should open.
-4. To modify one of the inner classes, go to the Containment Window, navigate to the (for example) 'Storage' node and select it. In the 'Scripts' Window under methods you would now see all the methods of that class that you can modify.
-5. Modify whatever you want to modify, save, and then either re-run the maven tool chain as mentioned above or, on the right hand side, in some empty area do a right-click and select 'Compile'. You can also press F7.
+2. In the Project Menu choose "Open": ![](https://github.com/leolegenie/notes/blob/master/resources/tde/tde1.png) 
+3. Select core-net/3.0, then click ok: ![](https://github.com/leolegenie/notes/blob/master/resources/tde/tde2.png).
+ If for whatever reason you don't see anything in that dialogue, click on Project Home and make sure this points to /tde (repository root/tde, NOT repository root/prj/tde). --> On the left side you should now have nodes in the Classes and Components tabs.
+4. Select the Components tab and navigate to the component you are interested here, in this example: Util/Daemon/QueueProcessor/Service/Grid/PartitionedService/PartitionedCache. Double click on that node. --> On the right hand side some windows should open. ![](https://github.com/leolegenie/notes/blob/master/resources/tde/tde3.png)
+5. To modify one of the inner classes, go to the Containment Window, navigate to the (for example) 'Storage' node and select it. In the 'Scripts' Window under methods you would now see all the methods of that class that you can modify.
+6. Modify whatever you want to modify, save, and then either re-run the maven tool chain as mentioned above or, on the right hand side, in some empty area do a right-click and select 'Compile'. You can also press F7.
 
 More another time. If you don't see something, try to play with the View menu or the different options when right-clicking on the right hand side.
-
-<TODO: Add some screenshots>
